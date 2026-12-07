@@ -16,3 +16,4 @@ for col in df.columns:
     if df[col].nunique()<20:
         print(df[col].value_counts())
         print('-'*20)
+
